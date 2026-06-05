@@ -1,0 +1,18 @@
+[package]
+name = "ansi-replace"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.80"
+description = "ANSI-aware string replacement that matches visible text while preserving escape sequences"
+license = "MIT OR Apache-2.0"
+homepage = "https://github.com/jprendes/ansi-replace"
+repository = "https://github.com/jprendes/ansi-replace"
+readme = "README.md"
+
+[dependencies]
+regex = { version = "1", optional = true }
+stable-pattern = "0.1.0"
+
+[features]
+default = ["regex"]
+regex = ["dep:regex"]
